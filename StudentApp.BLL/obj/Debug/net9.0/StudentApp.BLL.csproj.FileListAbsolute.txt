@@ -1,0 +1,11 @@
+C:\Users\Slava\Desktop\Lab5\StudentApp.BLL\bin\Debug\net9.0\StudentApp.BLL.deps.json
+C:\Users\Slava\Desktop\Lab5\StudentApp.BLL\bin\Debug\net9.0\StudentApp.BLL.dll
+C:\Users\Slava\Desktop\Lab5\StudentApp.BLL\bin\Debug\net9.0\StudentApp.BLL.pdb
+C:\Users\Slava\Desktop\Lab5\StudentApp.BLL\obj\Debug\net9.0\StudentApp.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Slava\Desktop\Lab5\StudentApp.BLL\obj\Debug\net9.0\StudentApp.BLL.AssemblyInfoInputs.cache
+C:\Users\Slava\Desktop\Lab5\StudentApp.BLL\obj\Debug\net9.0\StudentApp.BLL.AssemblyInfo.cs
+C:\Users\Slava\Desktop\Lab5\StudentApp.BLL\obj\Debug\net9.0\StudentApp.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Slava\Desktop\Lab5\StudentApp.BLL\obj\Debug\net9.0\StudentApp.BLL.dll
+C:\Users\Slava\Desktop\Lab5\StudentApp.BLL\obj\Debug\net9.0\refint\StudentApp.BLL.dll
+C:\Users\Slava\Desktop\Lab5\StudentApp.BLL\obj\Debug\net9.0\StudentApp.BLL.pdb
+C:\Users\Slava\Desktop\Lab5\StudentApp.BLL\obj\Debug\net9.0\ref\StudentApp.BLL.dll

@@ -1,0 +1,15 @@
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\bin\Debug\net9.0\StudentApp.DAL.deps.json
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\bin\Debug\net9.0\StudentApp.DAL.dll
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\bin\Debug\net9.0\StudentApp.DAL.pdb
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\bin\Debug\net9.0\StudentApp.BLL.dll
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\bin\Debug\net9.0\StudentApp.BLL.pdb
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\obj\Debug\net9.0\StudentApp.DAL.csproj.AssemblyReference.cache
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\obj\Debug\net9.0\StudentApp.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\obj\Debug\net9.0\StudentApp.DAL.AssemblyInfoInputs.cache
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\obj\Debug\net9.0\StudentApp.DAL.AssemblyInfo.cs
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\obj\Debug\net9.0\StudentApp.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\obj\Debug\net9.0\StudentA.E2336B71.Up2Date
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\obj\Debug\net9.0\StudentApp.DAL.dll
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\obj\Debug\net9.0\refint\StudentApp.DAL.dll
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\obj\Debug\net9.0\StudentApp.DAL.pdb
+C:\Users\Slava\Desktop\Lab5\StudentApp.DAL\obj\Debug\net9.0\ref\StudentApp.DAL.dll
